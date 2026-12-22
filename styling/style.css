@@ -33,6 +33,30 @@ h1{
     font-weight: 700;
     letter-spacing: -2px;
 }
+.image-placeholder {
+    background-color: #D6D1CA;
+    color: #77746D;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    font-size: 14px;
+}
+.hero-placeholder {
+    height: 450px;
+}
+.work-placeholder{
+    height: 300px;
+    transition: opacity 0.3s ease;
+}
+.work-placeholder:hover {
+    opacity:0.7;
+}
+.btn-dark {
+    background-color: #202020;
+    border-radius: 0;
+    padding: 12px 25px;
+}
 footer {
     font-size: 13px;
     border-top: 1px solid #D6D1CA;
