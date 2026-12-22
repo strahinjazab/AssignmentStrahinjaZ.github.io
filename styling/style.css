@@ -1,0 +1,40 @@
+body {
+    background-color: #F4F1EB;
+    color: #202020;
+    font-family: 'Inter', sans-serif;
+    margin: 0;
+}
+.navbar {
+    background-color: #F4F1EB;
+    padding: 20px 0;
+    border-bottom: 1px solid #D6D1CA;
+}
+.navbar-brand {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 22px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+.nav-link {
+    color: #202020;
+    font-size: 14px;
+    margin-left: 25px;
+    transition: opacity 0.3s;
+}
+.nav-link:hover {
+    opacity: 0.5;
+}
+main{
+    min-height: 70vh;
+}
+h1{
+    font-family: 'Montserrat', sans-serif;
+    font-size: 56px;
+    font-weight: 700;
+    letter-spacing: -2px;
+}
+footer {
+    font-size: 13px;
+    border-top: 1px solid #D6D1CA;
+    color: #77746D;
+}
