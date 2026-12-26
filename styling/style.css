@@ -52,6 +52,13 @@ h1{
 .work-placeholder:hover {
     opacity:0.7;
 }
+.featured-link {
+    color: #202020;
+    text-decoration: none;
+}
+.featured-link:hover { 
+    color: #B79A77;
+}
 .btn-dark {
     background-color: #202020;
     border-radius: 0;
@@ -61,4 +68,85 @@ footer {
     font-size: 13px;
     border-top: 1px solid #D6D1CA;
     color: #77746D;
+}
+
+/* Gallery css*/
+
+.gallery-page{
+    max-width: 1320px;
+    margin: 0 auto;
+    padding: 80px 24px;
+}
+.gallery-intro{
+    margin-bottom: 50px;
+}
+.gakkery-intro h1 {
+    font-size: 56px;
+    font-weight: 700;
+    letter-spacing: -2px;
+    margin-bottom: 15px;
+}
+.gallery-intro p {
+    color: #77746D;
+    font-size: 16px;
+}
+.gallery-filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    margin-bottom: 35px;
+}
+.filter-btn{
+    background: none;
+    border: none;
+    border-bottom: 2px solid transparent;
+    padding: 10px 0;
+    font-family: inherit;
+    font-size: 14px;
+    color: #77746D;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: color 0.3s ease;
+}
+.filter-btn:hover{
+    color: #202020;
+}
+.filter-btn.active{
+    color: #202020;
+    border-bottom-color: #202020;
+    font-weight: 600;
+}
+.filter-btn:focus-visible{
+    outline: 2px solid #202020;
+    outline-offset: 4px;
+}
+.gallery-grid{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 35px 24px;
+}
+.gallery-item h2{
+    font-size: 18px;
+    font-weight: 600;
+    margin-top: 15px;
+    margin-bottom: 5px;
+}
+.gallery-item p{
+    font-size: 14px;
+    color: #77746D;
+}
+.gallery-placeholder {
+    height: 360px;
+    background-color: #D6D1CA;
+    color: #77746D;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: opacity 0.3s ease;
+}
+.gallery-placeholder:hover{
+    opacity: 0.8;
+}
+.gallery-item.is-hidden{
+    display: none;
 }
